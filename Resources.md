@@ -1,5 +1,6 @@
 On this page we will gather interesting resources.
 ## Europe
+* [WISE - Groundwater](https://data.europa.eu/euodp/en/data/dataset/data_wise-groundwater)
 * [Waterbase](http://www.eea.europa.eu/data-and-maps/data/waterbase-water-quantity-9)
 ### Germany
 
