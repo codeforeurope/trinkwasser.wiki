@@ -1,3 +1,4 @@
+![What's in my Water?](http://codeforireland.com/wordpress/wp-content/uploads/2014/04/water-v2-wide.jpg)
 # Transparent Water #
 
 ## Intro #
