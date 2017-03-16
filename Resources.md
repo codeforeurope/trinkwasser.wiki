@@ -5,7 +5,6 @@ On this page we will gather interesting resources.
 ## Ireland
 
 ## Netherlands
-* Dutch National Measurement(sensor) network for [water](https://data.overheid.nl/data/dataset/meetpunten-landelijk-meetnet-water)
 * Groundwater information [WFS service](https://data.overheid.nl/data/dataset/grondwaterbeschermingsgebieden-01-02-03-04)
 
 ## Poland
