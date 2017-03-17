@@ -1,6 +1,7 @@
 On this page we will gather interesting resources.
 
-# Search engine for chemicals, compounds and substances (Used to get CAS standard codes)
+# Pubchem
+Search engine for chemicals, compounds and substances (Used to get CAS standard codes)
 https://pubchem.ncbi.nlm.nih.gov/
 
 ## Europe
