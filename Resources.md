@@ -1,7 +1,7 @@
 On this page we will gather interesting resources.
 
 ## General
-* [Pubchem](https://pubchem.ncbi.nlm.nih.gov/)Search engine for chemicals, compounds and substances (Used to get CAS standard codes)
+* [Pubchem](https://pubchem.ncbi.nlm.nih.gov/)S a search engine for chemicals, compounds and substances (Used to get CAS standard codes)
 * A lot about bottled Water on [OpenFoodFacts](https://world.openfoodfacts.org/category/waters)
 
 ## Europe
